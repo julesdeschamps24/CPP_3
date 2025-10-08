@@ -3,7 +3,7 @@
 
 ClapTrap::ClapTrap(std::string name) 
 	:_name(name), _health(10), _energy(10), _attack_damage(0) {
-	std::cout << getName() << "was just borned" << std::endl;
+	std::cout << getName() << " was just borned" << std::endl;
 	}
 
 ClapTrap::ClapTrap(const ClapTrap &copy) {
