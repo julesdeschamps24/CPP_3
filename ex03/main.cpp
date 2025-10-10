@@ -1,10 +1,23 @@
 #include "ClapTrap.hpp"
 #include "ScavTrap.hpp"
 #include "FragTrap.hpp"
+#include <DiamondTrap.hpp>
+#include <ostream>
 
 
 int	main(void)
 {
+	DiamondTrap Diamond("Jules");
+
+	std::cout << std::endl;
+	 
+	std::cout << "Health: "<<Diamond.getHealth() << std::endl;
+	std::cout << "Energy: "<<Diamond.getEnergy() << std::endl;
+	Diamond.attack("me");
+	Diamond.whoAmI();
+
+	std::cout << std::endl;
+
 	ClapTrap attack("attack");
 	ClapTrap def("victime");
 	ClapTrap heal("heal");

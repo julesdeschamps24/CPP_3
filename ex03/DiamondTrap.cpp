@@ -1,7 +1,10 @@
 #include "DiamondTrap.hpp"
+#include <ClapTrap.hpp>
+#include <FragTrap.hpp>
+#include <ScavTrap.hpp>
 
 DiamondTrap::DiamondTrap ( std::string name )
-: ClapTrap(name) {
+: ClapTrap(name + "_clap_name"), FragTrap(name), ScavTrap(name), _name(name) {
 	setHealth(100);
 	setEnergy(50);
 	setAttackDamage(30);
@@ -26,4 +29,10 @@ DiamondTrap& DiamondTrap::operator=( const DiamondTrap& other ){
 
 DiamondTrap::~DiamondTrap () {
 	std::cout << "DiamondTrap " << getName() << " was destroyed" << std::endl;
+}
+
+const std::string DiamondTrap::getName( void ) const { return (_name); }
+
+void DiamondTrap::whoAmI() {
+	std::cout << "DiamondTrap name: " << getName() << " and ClapTrap name: " << ClapTrap::getName()  << std::endl;
 }

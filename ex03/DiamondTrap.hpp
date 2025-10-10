@@ -12,9 +12,12 @@ class DiamondTrap : public FragTrap, public ScavTrap
 		DiamondTrap& operator=( const DiamondTrap &other );
 		~DiamondTrap();
 
+		using ScavTrap::attack;
+
 		void whoAmI();
 
 	 private:
+		const std::string getName( void ) const;
 		std::string _name;
 		
 };
