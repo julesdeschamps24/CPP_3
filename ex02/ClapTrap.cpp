@@ -63,7 +63,7 @@ void ClapTrap::takeDamage(unsigned int amount) {
 		return;
 	}
 
-	std::cout << "Clap Trap " << getName() << " lost " << amount << " hit points";
+	std::cout << "ClapTrap " << getName() << " lost " << amount << " hit points";
 	if(amount >= getHealth())
 	{
 		std::cout << " and just died" << std::endl;
