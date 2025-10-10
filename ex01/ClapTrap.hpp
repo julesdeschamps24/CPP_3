@@ -11,6 +11,11 @@ class ClapTrap
 		ClapTrap& operator=(const ClapTrap &other);
 		~ClapTrap();
 
+		void attack(const std::string& target);
+		void takeDamage(unsigned int amount);
+		void beRepaired(unsigned int amount);
+
+	protected:
 		const std::string& getName() const;
 		unsigned int getHealth() const;
 		unsigned int getEnergy() const;
@@ -21,11 +26,6 @@ class ClapTrap
 		void setEnergy(int energy);
 		void setAttackDamage(int attack_damage);
 
-		void attack(const std::string& target);
-		void takeDamage(unsigned int amount);
-		void beRepaired(unsigned int amount);
-
-	 private:
 		std::string _name;
 		int _health;
 		int _energy;

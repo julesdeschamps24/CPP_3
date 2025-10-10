@@ -3,12 +3,12 @@
 
 ClapTrap::ClapTrap(std::string name) 
 	:_name(name), _health(10), _energy(10), _attack_damage(0) {
-	std::cout << getName() << "  was just created" << std::endl;
+	std::cout << getName() << "  was created" << std::endl;
 	}
 
 ClapTrap::ClapTrap(const ClapTrap &copy) {
 	*this = copy;
-	std::cout << getName() << "  was just created by copy constructor" << std::endl;
+	std::cout << getName() << "  was created by copy constructor" << std::endl;
 };
 
 ClapTrap& ClapTrap::operator=(const ClapTrap &other) {

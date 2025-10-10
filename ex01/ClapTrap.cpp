@@ -3,12 +3,12 @@
 
 ClapTrap::ClapTrap(std::string name) 
 	:_name(name), _health(10), _energy(10), _attack_damage(0) {
-	std::cout << "ClapTrap "<< getName() << " was just borned" << std::endl;
+	std::cout << "ClapTrap "<< getName() << " was created" << std::endl;
 	}
 
 ClapTrap::ClapTrap(const ClapTrap &copy) {
 	*this = copy;
-	std::cout << "ClapTrap "<< getName() << " was just borned by copy constructor" << std::endl;
+	std::cout << "ClapTrap "<< getName() << " was created by copy constructor" << std::endl;
 };
 
 ClapTrap& ClapTrap::operator=(const ClapTrap &other) {
@@ -43,7 +43,7 @@ void ClapTrap::attack(const std::string& target) {
 		return;
 	}
 
-	int energy(getEnergy());
+	unsigned int energy(getEnergy());
 	
 	if(energy > 0)
 	{
@@ -54,8 +54,6 @@ void ClapTrap::attack(const std::string& target) {
 		return;
 	}
 	std::cout << "ClapTrap " << getName() <<  " is completly broke (out of energy)" << std::endl; 
-
-
 }
 
 void ClapTrap::takeDamage(unsigned int amount) {
