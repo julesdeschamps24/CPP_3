@@ -94,4 +94,3 @@ void ClapTrap::beRepaired(unsigned int amount) {
 	}
 	std::cout << "ClapTrap " << getName() <<  " is completly broke (out of energy)" << std::endl; 
 }
-
